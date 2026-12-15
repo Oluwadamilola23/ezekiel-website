@@ -134,8 +134,14 @@
 
 .phone-input-row {
   display: grid;
-  grid-template-columns: 142px minmax(0, 1fr);
+  grid-template-columns: 156px minmax(0, 1fr);
   gap: 10px;
+}
+
+.phone-input-row select {
+  padding-left: 12px;
+  padding-right: 34px;
+  font-size: 14px;
 }
 
 .inquiry-field input,
@@ -230,7 +236,7 @@
   }
 
   .phone-input-row {
-    grid-template-columns: 128px minmax(0, 1fr);
+    grid-template-columns: 142px minmax(0, 1fr);
   }
 
   .inquiry-form-actions {
