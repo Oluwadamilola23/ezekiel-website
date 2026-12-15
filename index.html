@@ -19,6 +19,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="contact.css">
 </head>
 
 <body>
@@ -566,14 +567,144 @@
           creative project you have in mind. Let's discuss a practical next step.
         </p>
 
-        <div class="contact-actions">
-          <a class="button button-light" href="mailto:ezekieldami23@gmail.com?subject=Project%20Inquiry%20for%20Ezekiel">
-            Discuss your project <span>↗</span>
+        <div class="contact-options" aria-label="Contact options">
+          <a class="contact-option contact-option-whatsapp" href="https://wa.me/message/IAXBTONTYFPFA1"
+            target="_blank" rel="noopener noreferrer">
+            <span class="contact-option-icon" aria-hidden="true">W</span>
+            <span class="contact-option-copy">
+              <strong>Chat on WhatsApp</strong>
+              <small>Fastest for quick questions</small>
+            </span>
+            <span class="contact-option-arrow" aria-hidden="true">↗</span>
           </a>
-          <button class="button button-outline" id="copy-email" data-email="ezekieldami23@gmail.com">
-            Copy email address
-          </button>
+
+          <a class="contact-option contact-option-facebook"
+            href="https://web.facebook.com/profile.php?id=61597702736960" target="_blank" rel="noopener noreferrer">
+            <span class="contact-option-icon" aria-hidden="true">f</span>
+            <span class="contact-option-copy">
+              <strong>Message on Facebook</strong>
+              <small>Connect and send me a message</small>
+            </span>
+            <span class="contact-option-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="contact-option contact-option-gmail"
+            href="mailto:ezekieldami23@gmail.com?subject=Project%20Inquiry%20for%20Ezekiel">
+            <span class="contact-option-icon" aria-hidden="true">@</span>
+            <span class="contact-option-copy">
+              <strong>Email via Gmail</strong>
+              <small>ezekieldami23@gmail.com</small>
+            </span>
+            <span class="contact-option-arrow" aria-hidden="true">↗</span>
+          </a>
         </div>
+
+        <form class="inquiry-form" id="project-inquiry-form">
+          <div class="inquiry-form-heading">
+            <h3>Tell me about your project</h3>
+            <p>Share your details and what you would like to discuss. I will reply with a practical next step.</p>
+          </div>
+
+          <div class="inquiry-form-grid">
+            <label class="inquiry-field">
+              <span>Your name *</span>
+              <input type="text" name="name" autocomplete="name" placeholder="Your full name" required>
+            </label>
+
+            <label class="inquiry-field">
+              <span>Business name</span>
+              <input type="text" name="business" autocomplete="organization" placeholder="Your business or company">
+            </label>
+
+            <label class="inquiry-field">
+              <span>Email address *</span>
+              <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+            </label>
+
+            <div class="inquiry-field">
+              <span id="phone-label">Phone or WhatsApp</span>
+              <div class="phone-input-row">
+                <select name="country-code" aria-label="Country code">
+                  <option value="+234" selected>+234 Nigeria</option>
+                  <option value="+1">+1 USA / Canada</option>
+                  <option value="+44">+44 United Kingdom</option>
+                  <option value="+61">+61 Australia</option>
+                  <option value="+43">+43 Austria</option>
+                  <option value="+32">+32 Belgium</option>
+                  <option value="+55">+55 Brazil</option>
+                  <option value="+86">+86 China</option>
+                  <option value="+45">+45 Denmark</option>
+                  <option value="+20">+20 Egypt</option>
+                  <option value="+33">+33 France</option>
+                  <option value="+49">+49 Germany</option>
+                  <option value="+233">+233 Ghana</option>
+                  <option value="+91">+91 India</option>
+                  <option value="+62">+62 Indonesia</option>
+                  <option value="+353">+353 Ireland</option>
+                  <option value="+39">+39 Italy</option>
+                  <option value="+81">+81 Japan</option>
+                  <option value="+254">+254 Kenya</option>
+                  <option value="+60">+60 Malaysia</option>
+                  <option value="+52">+52 Mexico</option>
+                  <option value="+31">+31 Netherlands</option>
+                  <option value="+64">+64 New Zealand</option>
+                  <option value="+47">+47 Norway</option>
+                  <option value="+92">+92 Pakistan</option>
+                  <option value="+63">+63 Philippines</option>
+                  <option value="+351">+351 Portugal</option>
+                  <option value="+65">+65 Singapore</option>
+                  <option value="+27">+27 South Africa</option>
+                  <option value="+34">+34 Spain</option>
+                  <option value="+46">+46 Sweden</option>
+                  <option value="+41">+41 Switzerland</option>
+                  <option value="+971">+971 UAE</option>
+                </select>
+                <input type="tel" name="phone" autocomplete="tel-national" aria-labelledby="phone-label"
+                  placeholder="801 234 5678">
+              </div>
+            </div>
+
+            <label class="inquiry-field inquiry-field-wide">
+              <span>What would you like help with? *</span>
+              <select name="service" required>
+                <option value="">Choose a service</option>
+                <option>CRM &amp; GoHighLevel automation</option>
+                <option>Email marketing</option>
+                <option>Website building or revamp</option>
+                <option>Funnel or landing page</option>
+                <option>Graphic design</option>
+                <option>AI image or video generation</option>
+                <option>CapCut short-form video editing</option>
+                <option>Virtual or marketing support</option>
+                <option>Something else</option>
+              </select>
+            </label>
+
+            <label class="inquiry-field inquiry-field-wide">
+              <span>What would you like to discuss? *</span>
+              <textarea name="message" rows="5" required
+                placeholder="Tell me about your business, your goal, and what you would like to improve."></textarea>
+            </label>
+          </div>
+
+          <div class="inquiry-form-actions">
+            <button class="button button-light" type="submit">
+              Send
+            </button>
+            <button class="button button-outline" type="button" id="inquiry-email-app">
+              Use email app instead
+            </button>
+            <button class="button button-outline" type="button" id="copy-email" data-email="ezekieldami23@gmail.com">
+              Copy email address
+            </button>
+          </div>
+
+          <p class="inquiry-form-note">
+            Submitting opens Gmail with your details addressed to ezekieldami23@gmail.com. Just press Send there.
+            Your details are not stored on this website.
+          </p>
+          <p class="inquiry-form-status" id="inquiry-form-status" aria-live="polite"></p>
+        </form>
 
         <div class="contact-details">
           <span>Freelance projects welcome</span>
@@ -602,6 +733,7 @@
 
   <div class="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
+  <script src="contact.js"></script>
 </body>
 
 </html>
